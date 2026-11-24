@@ -1,0 +1,17 @@
+# Credenciales 
+backend/config.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/

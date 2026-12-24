@@ -1,23 +1,7 @@
-"""
-SEMANA 1 - Análisis de ventas con Python y pandas
-==================================================
-Cómo usar este archivo:
-  1. Pon este archivo y sales-orders-10000.csv en la MISMA carpeta.
-  2. Instala pandas (una sola vez):   pip install pandas
-  3. Ejecuta:                         python semana1_analisis.py
 
-Lee el código de arriba hacia abajo. Cada bloque explica qué hace y por qué.
-Al final de cada bloque hay un EJERCICIO para que lo intentes tú solo.
-"""
-
-# ---------------------------------------------------------------
-# 0. IMPORTAR LIBRERÍAS
-# ---------------------------------------------------------------
-# pandas es LA herramienta de análisis de datos en Python.
-# Por convención se importa con el nombre corto "pd".
 import pandas as pd
 
-# Esto solo hace que las tablas se vean completas en la consola
+
 pd.set_option("display.width", 200)
 pd.set_option("display.max_columns", 30)
 
@@ -138,7 +122,7 @@ print(df.groupby("product_name")["profit"].sum().nlargest(10).round(2))
 
 
 print("\n9) Modo de envío (cantidad de pedidos y % del total):")
-modos = df["ship_mode"].value_counts()   # value_counts cuenta repeticiones
+modos = df["ship_mode"].value_counts()   +
 print(pd.DataFrame({"pedidos": modos, "porcentaje": (modos / len(df)).round(3)}))
 
 

@@ -1,0 +1,1 @@
+DB_URL = "mysql+pymysql://root:Santi1043960277%2B@localhost:3306/ventas_db"
